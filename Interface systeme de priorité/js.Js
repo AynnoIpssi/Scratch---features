@@ -1,0 +1,15 @@
+const leftPart = document.querySelector(".left-part")
+const rightPart = document.querySelector(".right-part")
+const part1 = document.querySelector(".part1")
+const part2 = document.querySelector(".part2")
+const part3 = document.querySelector(".part3")
+const expandButton = document.querySelector(".expand-button")
+
+expandButton.addEventListener("click", function(){
+    leftPart.classList.toggle("active")
+    rightPart.classList.toggle("active")
+    part1.classList.toggle("active")
+    part2.classList.toggle("active")
+    part3.classList.toggle("active")
+    expandButton.classList.toggle("active")
+})

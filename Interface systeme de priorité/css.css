@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, main{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+}
+
+.left-part{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 1%;
+}
+
+.part1{
+    background-color: rgb(31, 150, 255);
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.expand-button{
+    position: absolute;
+    top: 3%;
+    right: 52%;
+}
+
+.content1{
+    width: 10%;
+    height: 10%;
+    background-color: aquamarine;
+}
+
+.part2{
+    background-color: rgb(255, 29, 63);
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content2{
+    background-color: burlywood;
+    height: 10%;
+    width: 10%;
+}
+
+.right-part{
+    height: 100%;
+    width: 50%;
+    padding: 1%;
+}
+
+.part3{
+    background-color: rgb(200, 239, 69);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content3{
+    height: 10%;
+    width: 10%;
+    background-color: aqua;
+}
+
+.left-part.active{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.right-part.active{
+    display: none;
+}
+
+.part1.active{
+    width: 30%;
+    height: 100%;
+}
+
+.part2.active{
+    width: 70%;
+    height: 100%;
+}
+
+.part3.active{
+    display: none;
+}
+
+.expand-button.active{
+    position: absolute;
+    top: 2%;
+    right: 1%;
+}
